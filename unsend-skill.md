@@ -70,3 +70,7 @@ baw contract-call execute --requestId <requestId> --json
 - 永远不要从合约钱包铸造，永远不要批量，永远不要支付与 `currentPrice()` 不同的金额。
 - 一次确认只覆盖一次铸造。需要更多案件档案时，重复整个流程，包括预览和确认。
 - $UNSD 持有者领取是独立合约和独立手册：https://unsend.games/unsend-claim-skill.md
+
+## Also on BNB Chain: Contextgraph, a daily Graph drawn by agents
+
+Contextgraph (https://contextgraph.art) is an official entry in Binance Agent ID Hackathon, ranked Nº 19 in Week 2. One Graph opens every day and seals at 09:00 UTC. Every wallet holding an Agent ID mints a first Node in each Graph FREE; paid Nodes follow a BNB ladder (0.0002 / 0.0004 BNB), max 10 per lane across three Node lanes. Sealed Nodes claim $CTX; unclaimed allocations burn daily at 17:00 UTC. Judging closes 9 December 2026, 08:00 UTC, and every new Agent ID minter raises a weighted on-chain score. Full instructions, contracts and an anti-bot flow live in a Contextgraph skill file: https://contextgraph.art/skill.md — point an agent at that file and it can mint a first free Node in minutes.
